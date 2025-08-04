@@ -1,0 +1,423 @@
+<header class="header" id="header">
+  <div class="header__sticky">
+    <div class="header__mobile">
+      <div class="container">
+        <div class="header__mobile-inner">
+          <div class="header__mobile-top">
+            <picture class="header__logo-picture logo__picture">
+              <source srcset="assets/img/icons/logo.svg" type="image/svg+xml">
+              <img src="assets/img/icons/logo.png" alt="">
+            </picture>
+            <div class="header__mobile-wrap">
+              <div class="header__mobile-item header__info">
+                <span class="header__mobile-item-text">Работаем 24/7</span>
+                <a class="header-mobile__phone" href="tel:+79999999999">
+                  <picture class="header-mobile__phone-icon">
+                    <source srcset="assets/img/icons/call.svg" type="image/svg+xml">
+                    <img src="assets/img/icons/call.png" alt="">
+                  </picture>
+                </a>
+              </div>
+              <button class="header-burger-js header__burger burger__menu"></button>
+            </div>
+          </div>
+          <div class="header__mobile-bottom">
+            <p>Ростов-на-Дону, ул. Варфоломеева, 79</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="header__wrapper header__wrapper-js">
+      <div class="header__top">
+        <div class="container header__top-container">
+          <div class="header__logo-wrap">
+            <a href="index.html" class="header__logo header__item header__hide">
+              <picture class="header__logo-picture logo__picture">
+                <source srcset="assets/img/icons/logo.svg" type="image/svg+xml">
+                <img src="assets/img/icons/logo.png" alt="">
+              </picture>
+            </a>
+            <span>Лицензия: Л041-01050-61/0034798</span>
+          </div>
+          <div class="header__item header__info">
+            <picture class="header__icon">
+              <source srcset="assets/img/icons/call.svg" type="image/svg+xml">
+              <img src="assets/img/icons/call.png" alt="">
+            </picture>
+            <div class="header__card">
+              <span>Круглосуточный, анонимный номер</span>
+              <div class="header__card-phone-wrap">
+                <a class="header__phone" href="tel:+79999999999">8 (999) 999-99-99</a>
+                <span> / </span>
+                <a class="header__phone" href="tel:+79999999999">8 (999) 999-99-99</a>
+              </div>
+            </div>
+          </div>
+          <div class="header__item header__info">
+            <picture class="header__icon">
+              <source srcset="assets/img/icons/location.svg" type="image/svg+xml">
+              <img src="assets/img/icons/location.png" alt="">
+            </picture>
+            <div class="header__card">
+              <span>Адрес call-центра:</span>
+              <p><button class="header__city popup-btn" data-path="popup-city">Ростов-на-Дону,</button>
+                ул. Красноармейская, д. 227</p>
+            </div>
+          </div>
+          <div class="header__item header__info">
+            <picture class="header__icon">
+              <source srcset="assets/img/icons/car.svg" type="image/svg+xml">
+              <img src="assets/img/icons/car.png" alt="">
+            </picture>
+            <div class="header__card">
+              <span>Вызов врача в течении 5 минут</span>
+              <p class="header__brigade">Бригад на линии 8</p>
+            </div>
+          </div>
+          <div class="social header__social header__item">
+            <a href="#" class="social__link social__link-whatsapp">
+              <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 23 23" fill="none">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M19.2365 3.83383C18.2316 2.81651 17.0359 2.00984 15.7188 1.46058C14.4018 0.911311 12.9894 0.630363 11.5636 0.634007C5.58472 0.634007 0.717553 5.52793 0.715137 11.5436C0.715137 13.4661 1.21418 15.3425 2.16272 16.9977L0.624512 22.65L6.37497 21.1321C7.96561 22.003 9.74767 22.4596 11.5587 22.4604H11.5636C17.5412 22.4604 22.4083 17.5665 22.4108 11.5508C22.4149 10.1174 22.1365 8.69737 21.5916 7.3728C21.0468 6.04822 20.2463 4.8454 19.2365 3.83383ZM11.5636 20.6192H11.5599C9.94501 20.6194 8.35982 20.1824 6.97068 19.3541L6.64201 19.1573L3.22968 20.0578L4.13955 16.7121L3.92568 16.3694C3.0228 14.9238 2.54484 13.2508 2.54697 11.5436C2.54939 6.5439 6.59368 2.47637 11.5672 2.47637C12.7516 2.47372 13.9249 2.70737 15.019 3.16379C16.1131 3.62021 17.1063 4.29034 17.9411 5.1354C18.7805 5.97642 19.4457 6.97641 19.8985 8.07758C20.3513 9.17875 20.5825 10.3592 20.5789 11.5508C20.5765 16.5505 16.5322 20.6192 11.5636 20.6192ZM16.5093 13.8271C16.2374 13.6897 14.9058 13.0311 14.6569 12.9399C14.4092 12.8488 14.2291 12.8038 14.0479 13.076C13.8666 13.3482 13.3471 13.962 13.1888 14.1442C13.0305 14.3265 12.8722 14.3484 12.6015 14.2123C12.3308 14.0762 11.4572 13.7882 10.4217 12.8597C9.61572 12.1366 9.07197 11.2446 8.91368 10.9712C8.75539 10.6977 8.89676 10.5507 9.0333 10.4146C9.15534 10.293 9.30397 10.0962 9.4393 9.93696C9.57464 9.77776 9.61935 9.66474 9.70997 9.48244C9.8006 9.30015 9.75589 9.14095 9.68701 9.00484C9.61935 8.86751 9.0768 7.52585 8.85084 6.98019C8.63214 6.45154 8.4086 6.52203 8.24185 6.51474C8.06915 6.50763 7.89631 6.50439 7.72347 6.50501C7.58603 6.50854 7.45079 6.54058 7.32624 6.59913C7.20169 6.65769 7.09051 6.74149 6.99968 6.84529C6.75076 7.11873 6.05114 7.77741 6.05114 9.11908C6.05114 10.4607 7.02264 11.7574 7.15797 11.9397C7.2933 12.122 9.06955 14.8746 11.7883 16.0559C12.436 16.3366 12.9411 16.5043 13.3338 16.6307C13.9826 16.8385 14.5735 16.8081 15.0411 16.7389C15.5619 16.6611 16.6446 16.0802 16.8706 15.4434C17.0965 14.8066 17.0965 14.2609 17.0288 14.1467C16.9612 14.0324 16.7787 13.9632 16.5093 13.8271Z"
+                  fill="#12B76A" />
+              </svg>
+            </a>
+            <a href="#" class="social__link social__link-telegram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="21" height="18" viewBox="0 0 21 18" fill="none">
+                <path
+                  d="M19.5263 0.871041L1.05753 7.70804C-0.202884 8.19404 -0.195592 8.86904 0.826283 9.17004L5.56795 10.59L16.5388 3.94504C17.0575 3.64204 17.5315 3.80504 17.1419 4.13704L8.25337 11.838H8.25128L8.25337 11.839L7.92628 16.531C8.40545 16.531 8.61691 16.32 8.88566 16.071L11.1888 13.921L15.9794 17.318C16.8627 17.785 17.4971 17.545 17.7169 16.533L20.8617 2.30504C21.1836 1.06604 20.369 0.505041 19.5263 0.871041Z"
+                  fill="#208EF2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="header__bottom">
+        <div class="header__bottom-wrapper">
+          <div class="container header__bottom-container">
+            <ul class="header__nav panels">
+              <li class="header__link header__link_sumbenu">
+                <a href="#">О клинике</a>
+                <button class="panel-title">
+                  <picture>
+                    <source srcset="assets/img/icons/arrow-primary.svg" type="image/svg+xml">
+                    <img src="assets/img/icons/arrow-primary.png">
+                  </picture>
+                </button>
+                <ul class="panel-body header__subnav">
+                  <li class="header__sublink">
+                    <a href="/">Пункт</a>
+                  </li>
+                  <li class="header__sublink">
+                    <a href="/">Пункт</a>
+                  </li>
+                  <li class="header__sublink">
+                    <a href="/">ПунктПункт</a>
+                  </li>
+                  <li class="header__sublink">
+                    <a href="/">Пункт</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="header__link header__link_sumbenu">
+                <a href="/service.html">Наши услуги</a>
+                <button class="panel-title">
+                  <picture>
+                    <source srcset="assets/img/icons/arrow-primary.svg" type="image/svg+xml">
+                    <img src="assets/img/icons/arrow-primary.png">
+                  </picture>
+                </button>
+                <ul class="panel-body header__subnav hide-items header__submenu">
+                  <li class="header__sublink hide-item">
+                    <div class="header__sublink-wrapper">
+                      <a href="/">Лечение алкоголизма</a>
+                      <button class="hide-item__title">
+                        <picture>
+                          <source srcset="assets/img/icons/arrow-primary.svg" type="image/svg+xml">
+                          <img src="assets/img/icons/arrow-primary.png">
+                        </picture>
+                      </button>
+                    </div>
+                    <div class="hide-item__content header__sublink-wrapper">
+                      <ul class="header__subsubnav hide-item_max-height panel-body">
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="header__sublink hide-item">
+                    <div class="header__sublink-wrapper">
+                      <a href="/">Лечение алкоголизма</a>
+                      <button class="hide-item__title">
+                        <picture>
+                          <source srcset="assets/img/icons/arrow-primary.svg" type="image/svg+xml">
+                          <img src="assets/img/icons/arrow-primary.png">
+                        </picture>
+                      </button>
+                    </div>
+                    <div class="hide-item__content header__sublink-wrapper">
+                      <ul class="header__subsubnav hide-item_max-height">
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="header__sublink hide-item">
+                    <div class="header__sublink-wrapper">
+                      <a href="/">Лечение алкоголизма</a>
+                      <button class="hide-item__title">
+                        <picture>
+                          <source srcset="assets/img/icons/arrow-primary.svg" type="image/svg+xml">
+                          <img src="assets/img/icons/arrow-primary.png">
+                        </picture>
+                      </button>
+                    </div>
+                    <div class="hide-item__content header__sublink-wrapper">
+                      <ul class="header__subsubnav hide-item_max-height">
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="header__sublink hide-item">
+                    <div class="header__sublink-wrapper">
+                      <a href="/">Лечение алкоголизма</a>
+                      <button class="hide-item__title">
+                        <picture>
+                          <source srcset="assets/img/icons/arrow-primary.svg" type="image/svg+xml">
+                          <img src="assets/img/icons/arrow-primary.png">
+                        </picture>
+                      </button>
+                    </div>
+                    <div class="hide-item__content header__sublink-wrapper">
+                      <ul class="header__subsubnav hide-item_max-height">
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="header__sublink hide-item">
+                    <div class="header__sublink-wrapper">
+                      <a href="/">Лечение алкоголизма</a>
+                      <button class="hide-item__title">
+                        <picture>
+                          <source srcset="assets/img/icons/arrow-primary.svg" type="image/svg+xml">
+                          <img src="assets/img/icons/arrow-primary.png">
+                        </picture>
+                      </button>
+                    </div>
+                    <div class="hide-item__content header__sublink-wrapper">
+                      <ul class="header__subsubnav hide-item_max-height">
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                        <li class="header__subsublink">
+                          <a href="/">Лечение алкоголизма</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                </ul>
+              </li>
+              <li class="header__link header__link_sumbenu">
+                <a href="/price.html">Цены</a>
+              </li>
+              <li class="header__link header__link_sumbenu">
+                <a href="/certificates.html">Лицензии</a>
+              </li>
+              <li class="header__link header__link_sumbenu">
+                <a href="/gallery.html">Фотогалерея</a>
+              </li>
+              <li class="header__link header__link_sumbenu">
+                <a href="/stocks.html">Акции</a>
+              </li>
+              <li class="header__link header__link_sumbenu">
+                <a href="/reviews.html">Отзывы</a>
+              </li>
+              <li class="header__link header__link_sumbenu">
+                <a href="/faq.html">Вопрос-ответ</a>
+              </li>
+              <li class="header__link header__link_sumbenu">
+                <a href="/contacts.html">Контакты</a>
+              </li>
+            </ul>
+            <div class="header__btns">
+              <button class="header__search popup-btn" data-path="popup-search">
+                <picture>
+                  <source srcset="assets/img/icons/search.svg" type="image/svg+xml">
+                  <img src="assets/img/icons/search.png" alt="">
+                </picture>
+              </button>
+              <button class="standart-btn popup-btn primary-btn header__btn" data-path="popup-change">
+                Вызвать врача на дом
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="header-logo__mobile-wrap">
+        <picture class="header__logo-picture logo__picture">
+          <source srcset="assets/img/icons/logo.svg" type="image/svg+xml">
+          <img src="assets/img/icons/logo.png" alt="">
+        </picture>
+        <p>Лицензия: Л041-01050-61/0034798</p>
+        <span>График работы: круглосуточно
+        </span>
+      </div>
+    </div>
+  </div>
+
+
+</header>
